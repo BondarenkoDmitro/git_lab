@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Git project";
+    cout << "Updated Git project";
     return 0;
 }
